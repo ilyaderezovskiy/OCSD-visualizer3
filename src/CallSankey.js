@@ -42,7 +42,7 @@ function CallSankey({ data, vertices, eventlog }) {
   return (
     <div className="home">
       <svg id="chart" ref={svgRef} />
-      <button onClick={saveAsPng}>Save as PNG</button>
+      <button onClick={saveAsPng}></button>
     </div>
   );
 }
